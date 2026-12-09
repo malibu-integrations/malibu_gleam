@@ -1,0 +1,5 @@
+pub const default_base_url = "https://api.malibu.tech/v1"
+pub const chat_endpoint = "https://api.malibu.tech/v1/chat/completions"
+pub const default_model = "deepseek/deepseek-v4.1-flash"
+pub const tee_model = "deepseek/deepseek-v4.1-flash-uncensored-tee"
+pub const keys_url = "https://malibu.tech/console/keys/?ref=ghsdkgleam"
